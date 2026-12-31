@@ -1,0 +1,22 @@
+        weeks suspected_mean confirmed_mean suspected_total confirmed_total
+wk1_30     30        222.833         32.500            6685             975
+wk31_50    20        137.850         13.850            2757             277
+wk1_50     50        188.840         25.040            9442            1252
+wk6_12      7        375.714         65.143            2630             456
+        positivity
+wk1_30       0.146
+wk31_50      0.100
+wk1_50       0.133
+wk6_12       0.173
+Positivity wk1-30 0.146 vs wk31-50 0.100; prop.test P = 0.0000
+Spearman suspected vs confirmed: rho = 0.74, P = 7.2e-10
+Ratio mean suspected wk31-50 / wk1-30 = 0.62
+constant rho (theta=0)                     R0=1.59 amp=0.61 phase=292 rho=0.57 k=14.9 theta=0.00 NLL30=108.5 | wk31-50 predicted 156721 obs 277 | in 95% PI: 0/20
+rho proportional to suspected (theta=1)    R0=1.59 amp=0.57 phase=286 rho=0.80 k=10.5 theta=1.00 NLL30=112.0 | wk31-50 predicted 131651 obs 277 | in 95% PI: 0/20
+theta estimated                            R0=1.56 amp=0.58 phase=290 rho=0.80 k=23.4 theta=0.40 NLL30=104.9 | wk31-50 predicted 107531 obs 277 | in 95% PI: 0/20
+Required drop in reporting vs constant-rho forecast: x565.8 (obs/pred = 0.0018); observed fall in suspected cases x0.62
+ModelB constant rho (theta=0)                   Rhh=0.48 amp=0.36 phase=34 k=5.6 theta=0.00 NLL=185.6 AIC=381.2 | LR(Rhh=0.9)=6.5 LR(Rhh=1.0)=14.6
+ModelB rho proportional to suspected (theta=1)  Rhh=0.31 amp=0.24 phase=14 k=22.4 theta=1.00 NLL=162.8 AIC=335.6 | LR(Rhh=0.9)=21.7 LR(Rhh=1.0)=38.1
+ModelB theta estimated                          Rhh=0.31 amp=0.24 phase=13 k=22.4 theta=1.02 NLL=162.8 AIC=337.5 | LR(Rhh=0.9)=21.7 LR(Rhh=1.0)=37.9
+DONE
+finished
